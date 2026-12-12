@@ -1,0 +1,4 @@
+# Pvelo shared list. One entry per line:
+#   admin,PLAYER_ID
+#   flag,PLAYER_ID,REASON
+#   headset,PLAYER_ID,QUEST 3
